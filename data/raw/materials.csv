@@ -1,0 +1,5 @@
+host,formula,alloy,temperature_K,Eg_eV,Nc_cm3,Nv_cm3,ni_ref_cm3,eps_r,chi_eV,lattice_A,band_source,basic_source
+InGaAs,In0.53Ga0.47As,1,300,0.74,2.1e17,7.7e18,6.3e11,13.9,4.5,5.8687,NSM_InGaAs_band,NSM_InGaAs_basic
+InP,InP,0,300,1.344,5.7e17,1.1e19,1.3e7,12.5,4.38,5.8687,NSM_InP_band,NSM_InP_basic
+GaAs,GaAs,0,300,1.424,4.7e17,9e18,2.1e6,12.9,4.07,5.65325,NSM_GaAs_band,NSM_GaAs_basic
+InAs,InAs,0,300,0.354,8.7e16,6.6e18,1e15,15.15,4.9,6.0583,NSM_InAs_band,NSM_InAs_basic

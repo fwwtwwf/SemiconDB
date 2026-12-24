@@ -1,0 +1,35 @@
+host,symbol,role,energy,unit,qualifier,note,source
+InGaAs,Si,D,5,meV,approx,,NSM_InGaAs_band
+InGaAs,Ge,D,5,meV,approx,,NSM_InGaAs_band
+InGaAs,Sn,D,5,meV,approx,,NSM_InGaAs_band
+InGaAs,C,D,5,meV,approx,,NSM_InGaAs_band
+InGaAs,Zn,A,20,meV,approx,,NSM_InGaAs_band
+InGaAs,Mg,A,25,meV,approx,,NSM_InGaAs_band
+InGaAs,Cd,A,30,meV,approx,,NSM_InGaAs_band
+InGaAs,Mn,A,50,meV,approx,,NSM_InGaAs_band
+InP,S,D,0.0057,eV,approx,,NSM_InP_band
+InP,Si,D,0.0057,eV,approx,,NSM_InP_band
+InP,Sn,D,0.0057,eV,approx,,NSM_InP_band
+InP,Ge,D,0.0057,eV,approx,,NSM_InP_band
+InP,Be,A,0.030,eV,listed,MBE,NSM_InP_band
+InP,Mg,A,0.030,eV,listed,MBE,NSM_InP_band
+InP,Zn,A,0.035,eV,listed,,NSM_InP_band
+InP,C,A,0.040,eV,listed,,NSM_InP_band
+InP,Cd,A,0.057,eV,listed,,NSM_InP_band
+InP,Si,A,0.030,eV,listed,,NSM_InP_band
+InP,Ge,A,0.021,eV,listed,,NSM_InP_band
+GaAs,Si,D,0.006,eV,approx,,NSM_GaAs_band
+GaAs,Se,D,0.006,eV,approx,,NSM_GaAs_band
+GaAs,S,D,0.006,eV,approx,,NSM_GaAs_band
+GaAs,Ge,D,0.006,eV,approx,,NSM_GaAs_band
+GaAs,Sn,D,0.006,eV,approx,,NSM_GaAs_band
+GaAs,C,A,0.020,eV,approx,,NSM_GaAs_band
+GaAs,Ge,A,0.030,eV,approx,,NSM_GaAs_band
+GaAs,Zn,A,0.025,eV,approx,,NSM_GaAs_band
+InAs,Si,D,0.001,eV,lower_bound,Excluded from calculations,NSM_InAs_band
+InAs,Se,D,0.001,eV,lower_bound,Excluded from calculations,NSM_InAs_band
+InAs,Sn,A,0.010,eV,listed,,NSM_InAs_band
+InAs,Ge,A,0.014,eV,listed,,NSM_InAs_band
+InAs,Si,A,0.020,eV,listed,,NSM_InAs_band
+InAs,Cd,A,0.015,eV,listed,,NSM_InAs_band
+InAs,Zn,A,0.010,eV,listed,,NSM_InAs_band

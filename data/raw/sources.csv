@@ -1,0 +1,14 @@
+id,database_name,url,locator
+NSM_InGaAs_band,Ioffe NSM Archive,https://www.ioffe.ru/SVA/NSM/Semicond/GaInAs/bandstr.html,"Basic parameters, donors and acceptors, band discontinuities"
+NSM_InGaAs_basic,Ioffe NSM Archive,https://www.ioffe.ru/SVA/NSM/Semicond/GaInAs/basic.html,"Static permittivity, affinity, lattice constant"
+NSM_InP_band,Ioffe NSM Archive,https://www.ioffe.ru/SVA/NSM/Semicond/InP/bandstr.html,"Basic parameters, donors and acceptors"
+NSM_InP_basic,Ioffe NSM Archive,https://www.ioffe.ru/SVA/NSM/Semicond/InP/basic.html,"Static permittivity, affinity, lattice constant"
+NSM_GaAs_band,Ioffe NSM Archive,https://www.ioffe.ru/SVA/NSM/Semicond/GaAs/bandstr.html,"Basic parameters, donors and acceptors"
+NSM_GaAs_basic,Ioffe NSM Archive,https://www.ioffe.ru/SVA/NSM/Semicond/GaAs/basic.html,"Static permittivity, affinity, lattice constant"
+NSM_InAs_band,Ioffe NSM Archive,https://www.ioffe.ru/SVA/NSM/Semicond/InAs/bandstr.html,"Basic parameters, donors and acceptors"
+NSM_InAs_basic,Ioffe NSM Archive,https://www.ioffe.ru/SVA/NSM/Semicond/InAs/basic.html,"Static permittivity, affinity, lattice constant"
+SC_mu,Solcore 5.10.1,https://pypi.org/project/solcore/5.10.1/,"solcore/material_data/mobility_parameters.json, entries 1 and 2"
+SC_InP,Solcore 5.10.1,https://pypi.org/project/solcore/5.10.1/,"solcore/material_data/InP-Material/{n,k}.txt"
+SC_GaAs,Solcore 5.10.1,https://pypi.org/project/solcore/5.10.1/,"solcore/material_data/GaAs-Material/{n,k}.txt"
+SC_InGaAs,Solcore 5.10.1,https://pypi.org/project/solcore/5.10.1/,solcore/material_data/InGaAs-Material/053_InGaAs.txt
+SC_InAs,Solcore 5.10.1,https://pypi.org/project/solcore/5.10.1/,solcore/material_data/InGaAs-Material/100_InGaAs.txt
