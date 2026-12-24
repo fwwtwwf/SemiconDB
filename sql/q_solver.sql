@@ -1,4 +1,3 @@
--- Low-field reference inputs at a common total impurity concentration.
 SELECT host,temperature_K,density_cm3,Eg_eV,eps_r,eps_r*8.8541878128e-14 AS epsilon_F_cm,
        Nc_cm3,Nv_cm3,ni_calc_cm3,ni_calc_cm3*ni_calc_cm3 AS ni_squared_cm6,
        e.mu_cm2_Vs AS mu_n_cm2_Vs,h.mu_cm2_Vs AS mu_p_cm2_Vs,
